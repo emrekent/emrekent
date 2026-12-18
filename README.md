@@ -6,7 +6,7 @@ attribution, and production AI agents.
 Growth operations, not growth hacking. Everything I build is documented, reports its own
 failures, and has a human review gate where judgment matters.
 
-[emrekent.com](https://emrekent.com) · [LinkedIn](https://www.linkedin.com/in/emrekent) · [FlowKit Systems](https://flowkitsystems.com)
+[Website](https://emrekent.com) · [Case studies](https://emrekent.com/case-studies/) · [LinkedIn](https://www.linkedin.com/in/emrekent)
 
 ## Systems I have shipped
 
@@ -43,7 +43,6 @@ blended CPI, improving CPI 14% while scaling spend.
 TypeScript · Next.js · React · Python · Supabase (PostgreSQL) · n8n · GoHighLevel ·
 Vercel · GitHub Actions · Zod · Meta Conversions API · GA4
 
-## Elsewhere
+## More about my work
 
-Building in public at [Emre Automates](https://emreautomates.com).
-Commercial work through [FlowKit Systems](https://flowkitsystems.com).
+Explore my [projects and case studies](https://emrekent.com/case-studies/), read my [notes](https://emrekent.com/notes/), or [get in touch](https://emrekent.com/#contact).
